@@ -1,9 +1,41 @@
 {
-  "updatedAt": "2026-10-06T16:36:31.716Z",
+  "updatedAt": "2026-10-08T07:06:31.297Z",
   "source": "C:/Users/VOS-User/Pictures/Saved Pictures",
-  "count": 41,
-  "total": 41,
+  "count": 45,
+  "total": 45,
   "items": [
+    {
+      "hash": "681c43a20cd2",
+      "src": "/photos/681c43a20cd2.webp",
+      "title": "HPXYos_a4AEEUMM",
+      "date": "2026-10-08",
+      "desc": "2026-10-08",
+      "source": "竖屏图集/HPXYos_a4AEEUMM.jpg"
+    },
+    {
+      "hash": "58ce5859d0e4",
+      "src": "/photos/58ce5859d0e4.webp",
+      "title": "129773927_p0",
+      "date": "2026-10-08",
+      "desc": "2026-10-08",
+      "source": "竖屏图集/129773927_p0.png"
+    },
+    {
+      "hash": "a95c40f5eed3",
+      "src": "/photos/a95c40f5eed3.webp",
+      "title": "HSVF1L9asAAsZiJ",
+      "date": "2026-10-08",
+      "desc": "2026-10-08",
+      "source": "竖屏图集/HSVF1L9asAAsZiJ.jpg"
+    },
+    {
+      "hash": "b888f0eeee47",
+      "src": "/photos/b888f0eeee47.webp",
+      "title": "HSo_IlbawAAN28V",
+      "date": "2026-10-08",
+      "desc": "2026-10-08",
+      "source": "竖屏图集/HSo_IlbawAAN28V.jpg"
+    },
     {
       "hash": "48f6c1d38a85",
       "src": "/photos/48f6c1d38a85.webp",
@@ -538,6 +570,26 @@
       1791303109508.4333,
       448027,
       "490b2380b210"
+    ],
+    "竖屏图集/129773927_p0.png": [
+      1791441792511.6978,
+      500364,
+      "58ce5859d0e4"
+    ],
+    "竖屏图集/HPXYos_a4AEEUMM.jpg": [
+      1791441794039.0295,
+      61135,
+      "681c43a20cd2"
+    ],
+    "竖屏图集/HSo_IlbawAAN28V.jpg": [
+      1791441773371.755,
+      53610,
+      "b888f0eeee47"
+    ],
+    "竖屏图集/HSVF1L9asAAsZiJ.jpg": [
+      1791441776995.9949,
+      64366,
+      "a95c40f5eed3"
     ]
   },
   "gated": {
