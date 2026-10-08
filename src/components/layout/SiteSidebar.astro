@@ -19,7 +19,23 @@ const icons: Record<string, string> = {
 };
 ---
 
-<aside class="app-aside">
+<header class="mobile-bar" data-mobile-bar>
+  <button
+    class="nav-toggle"
+    type="button"
+    data-nav-toggle
+    aria-label="打开菜单"
+    aria-expanded="false"
+    aria-controls="site-nav"
+  >
+    <span></span><span></span><span></span>
+  </button>
+  <img class="mobile-bar-avatar" src={site.avatar} alt={site.author} />
+  <span class="mobile-bar-title">{site.author}</span>
+</header>
+
+<aside class="app-aside" id="site-nav" data-site-nav>
+  <button class="nav-close" type="button" data-nav-close aria-label="关闭菜单">✕</button>
   <!-- 头像 + 站名 -->
   <div class="flex flex-col items-center text-center">
     <div class="relative">
@@ -95,3 +111,43 @@ const icons: Record<string, string> = {
     © {new Date().getFullYear()} {site.author}
   </p>
 </aside>
+
+<div class="nav-overlay" data-nav-overlay></div>
+
+<script>
+  // 移动端抽屉菜单：汉堡开合、遮罩/ESC/点导航关闭、锁滚动
+  function initNavDrawer() {
+    const toggle = document.querySelector<HTMLButtonElement>('[data-nav-toggle]');
+    const aside = document.querySelector<HTMLElement>('[data-site-nav]');
+    const overlay = document.querySelector<HTMLElement>('[data-nav-overlay]');
+    const close = document.querySelector<HTMLElement>('[data-nav-close]');
+    if (!toggle || !aside || !overlay) return;
+    if (toggle.dataset.bound === '1') return;
+    toggle.dataset.bound = '1';
+
+    const open = () => {
+      aside.classList.add('is-open');
+      overlay.classList.add('is-on');
+      toggle.setAttribute('aria-expanded', 'true');
+      document.documentElement.classList.add('nav-open');
+    };
+    const shut = () => {
+      aside.classList.remove('is-open');
+      overlay.classList.remove('is-on');
+      toggle.setAttribute('aria-expanded', 'false');
+      document.documentElement.classList.remove('nav-open');
+    };
+    const isOpen = () => aside.classList.contains('is-open');
+
+    toggle.addEventListener('click', () => (isOpen() ? shut() : open()));
+    overlay.addEventListener('click', shut);
+    close?.addEventListener('click', shut);
+    // 点任意导航项后自动收起
+    aside.querySelectorAll('a.nav-item').forEach((a) => a.addEventListener('click', shut));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && isOpen()) shut();
+    });
+  }
+  initNavDrawer();
+  document.addEventListener('astro:page-load', initNavDrawer);
+</script>
