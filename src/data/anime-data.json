@@ -1,70 +1,12 @@
 {
-  "fetchedAt": "2026-11-28T09:42:58.984Z",
-  "total": 15,
+  "fetchedAt": "2026-11-28T17:55:02.437Z",
+  "total": 12,
   "days": [
-    {
-      "date": "11-28",
-      "dateTs": 1795795200,
-      "weekday": "六",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "3854826",
-          "title": "凡人修仙传",
-          "index": "第202话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/e498647cae38ac05efb4f1119b36e8e911b22b34.png",
-          "seasonId": 28747,
-          "url": "https://www.bilibili.com/bangumi/play/ep3854826",
-          "delay": ""
-        },
-        {
-          "id": "7332921",
-          "title": "好奇心俱乐部（ Question Club）",
-          "index": "第23话",
-          "time": "17:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/face3326abe6461c3bef38ef3e86d72a3c3776d0.png",
-          "seasonId": 324706,
-          "url": "https://www.bilibili.com/bangumi/play/ep7332921",
-          "delay": ""
-        },
-        {
-          "id": "8067162",
-          "title": "我是不白吃",
-          "index": "即将更新 第1110话",
-          "time": "19:00",
-          "cover": "http://i0.hdslb.com/bfs/bangumi/image/8ac62df8d1d0c5db8e844f34ca6d3d00548633c2.jpg",
-          "seasonId": 34149,
-          "url": "https://www.bilibili.com/bangumi/play/ep8067162",
-          "delay": ""
-        },
-        {
-          "id": "0",
-          "title": "名侦探柯南",
-          "index": "即将更新 ",
-          "time": "19:30",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/a8d4dad96d5eef87c1ef985c29f42d4189992f84.png",
-          "seasonId": 33378,
-          "url": "https://www.bilibili.com/bangumi/play/ep0",
-          "delay": "数码修复，本周停更"
-        },
-        {
-          "id": "0",
-          "title": "名侦探柯南（中配）",
-          "index": "即将更新 ",
-          "time": "19:30",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/d106f458bb63f0dc78c49886ec27b1a137b14e96.png",
-          "seasonId": 33415,
-          "url": "https://www.bilibili.com/bangumi/play/ep0",
-          "delay": "数码修复，本周停更"
-        }
-      ]
-    },
     {
       "date": "11-29",
       "dateTs": 1795881600,
       "weekday": "日",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "8195439",
@@ -202,6 +144,34 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/face3326abe6461c3bef38ef3e86d72a3c3776d0.png",
           "seasonId": 324706,
           "url": "https://www.bilibili.com/bangumi/play/ep7332923",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "12-5",
+      "dateTs": 1796400000,
+      "weekday": "六",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "3854827",
+          "title": "凡人修仙传",
+          "index": "第203话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/e498647cae38ac05efb4f1119b36e8e911b22b34.png",
+          "seasonId": 28747,
+          "url": "https://www.bilibili.com/bangumi/play/ep3854827",
+          "delay": ""
+        },
+        {
+          "id": "7332924",
+          "title": "好奇心俱乐部（ Question Club）",
+          "index": "第26话",
+          "time": "17:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/face3326abe6461c3bef38ef3e86d72a3c3776d0.png",
+          "seasonId": 324706,
+          "url": "https://www.bilibili.com/bangumi/play/ep7332924",
           "delay": ""
         }
       ]
