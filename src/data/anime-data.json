@@ -1,50 +1,12 @@
 {
-  "fetchedAt": "2026-11-29T09:45:32.709Z",
-  "total": 12,
+  "fetchedAt": "2026-11-29T18:27:22.844Z",
+  "total": 11,
   "days": [
-    {
-      "date": "11-29",
-      "dateTs": 1795881600,
-      "weekday": "日",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "8195439",
-          "title": "肥志百科",
-          "index": "第179话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/30c124c6f85df11a8a830df5810c2196c95880c7.jpg",
-          "seasonId": 34569,
-          "url": "https://www.bilibili.com/bangumi/play/ep8195439",
-          "delay": ""
-        },
-        {
-          "id": "6613857",
-          "title": "牧神记",
-          "index": "第111话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/f0eb30d18f76a542220d093be739e814b29c3f61.jpg",
-          "seasonId": 45969,
-          "url": "https://www.bilibili.com/bangumi/play/ep6613857",
-          "delay": ""
-        },
-        {
-          "id": "7332922",
-          "title": "好奇心俱乐部（ Question Club）",
-          "index": "第24话",
-          "time": "17:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/face3326abe6461c3bef38ef3e86d72a3c3776d0.png",
-          "seasonId": 324706,
-          "url": "https://www.bilibili.com/bangumi/play/ep7332922",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "11-30",
       "dateTs": 1795968000,
       "weekday": "一",
-      "isToday": false,
+      "isToday": true,
       "episodes": []
     },
     {
@@ -172,6 +134,34 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/face3326abe6461c3bef38ef3e86d72a3c3776d0.png",
           "seasonId": 324706,
           "url": "https://www.bilibili.com/bangumi/play/ep7332924",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "12-6",
+      "dateTs": 1796486400,
+      "weekday": "日",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "6613858",
+          "title": "牧神记",
+          "index": "第112话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/f0eb30d18f76a542220d093be739e814b29c3f61.jpg",
+          "seasonId": 45969,
+          "url": "https://www.bilibili.com/bangumi/play/ep6613858",
+          "delay": ""
+        },
+        {
+          "id": "7332925",
+          "title": "好奇心俱乐部（ Question Club）",
+          "index": "第27话",
+          "time": "17:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/face3326abe6461c3bef38ef3e86d72a3c3776d0.png",
+          "seasonId": 324706,
+          "url": "https://www.bilibili.com/bangumi/play/ep7332925",
           "delay": ""
         }
       ]
