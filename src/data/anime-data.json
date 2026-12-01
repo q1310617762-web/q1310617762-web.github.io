@@ -1,19 +1,12 @@
 {
-  "fetchedAt": "2026-11-30T10:56:31.745Z",
+  "fetchedAt": "2026-12-01T08:16:43.405Z",
   "total": 12,
   "days": [
-    {
-      "date": "11-30",
-      "dateTs": 1795968000,
-      "weekday": "一",
-      "isToday": true,
-      "episodes": []
-    },
     {
       "date": "12-1",
       "dateTs": 1796054400,
       "weekday": "二",
-      "isToday": false,
+      "isToday": true,
       "episodes": []
     },
     {
@@ -175,6 +168,13 @@
           "delay": ""
         }
       ]
+    },
+    {
+      "date": "12-7",
+      "dateTs": 1796572800,
+      "weekday": "一",
+      "isToday": false,
+      "episodes": []
     }
   ]
 }
