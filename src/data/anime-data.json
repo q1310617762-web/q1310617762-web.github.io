@@ -1,19 +1,12 @@
 {
-  "fetchedAt": "2026-12-01T08:16:43.405Z",
-  "total": 12,
+  "fetchedAt": "2026-12-02T07:29:59.892Z",
+  "total": 14,
   "days": [
-    {
-      "date": "12-1",
-      "dateTs": 1796054400,
-      "weekday": "二",
-      "isToday": true,
-      "episodes": []
-    },
     {
       "date": "12-2",
       "dateTs": 1796140800,
       "weekday": "三",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "6645858",
@@ -23,6 +16,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/7d69ad543f02cdda4f457faddc9f656739bf10ad.jpg",
           "seasonId": 247422,
           "url": "https://www.bilibili.com/bangumi/play/ep6645858",
+          "delay": ""
+        },
+        {
+          "id": "8378155",
+          "title": "我是不白吃",
+          "index": "即将更新 第1111话",
+          "time": "19:00",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/8ac62df8d1d0c5db8e844f34ca6d3d00548633c2.jpg",
+          "seasonId": 34149,
+          "url": "https://www.bilibili.com/bangumi/play/ep8378155",
           "delay": ""
         }
       ]
@@ -34,13 +37,13 @@
       "isToday": false,
       "episodes": [
         {
-          "id": "5450397",
+          "id": "8386511",
           "title": "雪王来了！",
           "index": "第34话",
           "time": "11:00",
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/c8ed5b61b9ede38e9117dda62cfd9acf6e16ed28.jpg",
           "seasonId": 283870,
-          "url": "https://www.bilibili.com/bangumi/play/ep5450397",
+          "url": "https://www.bilibili.com/bangumi/play/ep8386511",
           "delay": ""
         }
       ]
@@ -138,6 +141,16 @@
           "seasonId": 324706,
           "url": "https://www.bilibili.com/bangumi/play/ep7332924",
           "delay": ""
+        },
+        {
+          "id": "8378156",
+          "title": "我是不白吃",
+          "index": "第1112话",
+          "time": "19:00",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/8ac62df8d1d0c5db8e844f34ca6d3d00548633c2.jpg",
+          "seasonId": 34149,
+          "url": "https://www.bilibili.com/bangumi/play/ep8378156",
+          "delay": ""
         }
       ]
     },
@@ -173,6 +186,13 @@
       "date": "12-7",
       "dateTs": 1796572800,
       "weekday": "一",
+      "isToday": false,
+      "episodes": []
+    },
+    {
+      "date": "12-8",
+      "dateTs": 1796659200,
+      "weekday": "二",
       "isToday": false,
       "episodes": []
     }
