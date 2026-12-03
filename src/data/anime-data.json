@@ -1,40 +1,12 @@
 {
-  "fetchedAt": "2026-12-02T07:29:59.892Z",
-  "total": 14,
+  "fetchedAt": "2026-12-03T12:13:55.260Z",
+  "total": 13,
   "days": [
-    {
-      "date": "12-2",
-      "dateTs": 1796140800,
-      "weekday": "三",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "6645858",
-          "title": "苏东坡与杭州的故事",
-          "index": "第50话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/7d69ad543f02cdda4f457faddc9f656739bf10ad.jpg",
-          "seasonId": 247422,
-          "url": "https://www.bilibili.com/bangumi/play/ep6645858",
-          "delay": ""
-        },
-        {
-          "id": "8378155",
-          "title": "我是不白吃",
-          "index": "即将更新 第1111话",
-          "time": "19:00",
-          "cover": "http://i0.hdslb.com/bfs/bangumi/image/8ac62df8d1d0c5db8e844f34ca6d3d00548633c2.jpg",
-          "seasonId": 34149,
-          "url": "https://www.bilibili.com/bangumi/play/ep8378155",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "12-3",
       "dateTs": 1796227200,
       "weekday": "四",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "8386511",
@@ -75,13 +47,13 @@
           "delay": ""
         },
         {
-          "id": "5450398",
+          "id": "8403658",
           "title": "雪王来了！",
           "index": "第35话",
           "time": "11:00",
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/c8ed5b61b9ede38e9117dda62cfd9acf6e16ed28.jpg",
           "seasonId": 283870,
-          "url": "https://www.bilibili.com/bangumi/play/ep5450398",
+          "url": "https://www.bilibili.com/bangumi/play/ep8403658",
           "delay": ""
         },
         {
@@ -195,6 +167,24 @@
       "weekday": "二",
       "isToday": false,
       "episodes": []
+    },
+    {
+      "date": "12-9",
+      "dateTs": 1796745600,
+      "weekday": "三",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "6646019",
+          "title": "苏东坡与杭州的故事",
+          "index": "第52话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/7d69ad543f02cdda4f457faddc9f656739bf10ad.jpg",
+          "seasonId": 247422,
+          "url": "https://www.bilibili.com/bangumi/play/ep6646019",
+          "delay": ""
+        }
+      ]
     }
   ]
 }
