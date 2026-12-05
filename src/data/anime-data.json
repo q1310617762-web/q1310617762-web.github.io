@@ -1,75 +1,17 @@
 {
-  "fetchedAt": "2026-12-05T10:04:10.858Z",
-  "total": 15,
+  "fetchedAt": "2026-12-05T23:45:04.580Z",
+  "total": 11,
   "days": [
-    {
-      "date": "12-5",
-      "dateTs": 1796400000,
-      "weekday": "六",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "3854827",
-          "title": "凡人修仙传",
-          "index": "第203话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/e498647cae38ac05efb4f1119b36e8e911b22b34.png",
-          "seasonId": 28747,
-          "url": "https://www.bilibili.com/bangumi/play/ep3854827",
-          "delay": ""
-        },
-        {
-          "id": "7332924",
-          "title": "好奇心俱乐部（ Question Club）",
-          "index": "第26话",
-          "time": "17:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/face3326abe6461c3bef38ef3e86d72a3c3776d0.png",
-          "seasonId": 324706,
-          "url": "https://www.bilibili.com/bangumi/play/ep7332924",
-          "delay": ""
-        },
-        {
-          "id": "8378156",
-          "title": "我是不白吃",
-          "index": "即将更新 第1112话",
-          "time": "19:00",
-          "cover": "http://i0.hdslb.com/bfs/bangumi/image/8ac62df8d1d0c5db8e844f34ca6d3d00548633c2.jpg",
-          "seasonId": 34149,
-          "url": "https://www.bilibili.com/bangumi/play/ep8378156",
-          "delay": ""
-        },
-        {
-          "id": "8468422",
-          "title": "名侦探柯南",
-          "index": "即将更新 第1282话",
-          "time": "19:30",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/a8d4dad96d5eef87c1ef985c29f42d4189992f84.png",
-          "seasonId": 33378,
-          "url": "https://www.bilibili.com/bangumi/play/ep8468422",
-          "delay": ""
-        },
-        {
-          "id": "8468423",
-          "title": "名侦探柯南（中配）",
-          "index": "即将更新 第1282话",
-          "time": "19:30",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/d106f458bb63f0dc78c49886ec27b1a137b14e96.png",
-          "seasonId": 33415,
-          "url": "https://www.bilibili.com/bangumi/play/ep8468423",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "12-6",
       "dateTs": 1796486400,
       "weekday": "日",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "8463409",
           "title": "肥志百科",
-          "index": "第180话",
+          "index": "即将更新 第180话",
           "time": "10:00",
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/30c124c6f85df11a8a830df5810c2196c95880c7.jpg",
           "seasonId": 34569,
@@ -79,7 +21,7 @@
         {
           "id": "6613858",
           "title": "牧神记",
-          "index": "第112话",
+          "index": "即将更新 第112话",
           "time": "11:00",
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/f0eb30d18f76a542220d093be739e814b29c3f61.jpg",
           "seasonId": 45969,
@@ -202,6 +144,24 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/09adce8333dbde03f546e701548ba757871abe53.jpg",
           "seasonId": 96881,
           "url": "https://www.bilibili.com/bangumi/play/ep8267843",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "12-12",
+      "dateTs": 1797004800,
+      "weekday": "六",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "3854828",
+          "title": "凡人修仙传",
+          "index": "第204话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/e498647cae38ac05efb4f1119b36e8e911b22b34.png",
+          "seasonId": 28747,
+          "url": "https://www.bilibili.com/bangumi/play/ep3854828",
           "delay": ""
         }
       ]
