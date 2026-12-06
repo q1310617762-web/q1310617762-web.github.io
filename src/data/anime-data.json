@@ -1,50 +1,12 @@
 {
-  "fetchedAt": "2026-12-06T09:47:37.377Z",
-  "total": 11,
+  "fetchedAt": "2026-12-06T18:28:03.444Z",
+  "total": 9,
   "days": [
-    {
-      "date": "12-6",
-      "dateTs": 1796486400,
-      "weekday": "日",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "8463409",
-          "title": "肥志百科",
-          "index": "第180话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/30c124c6f85df11a8a830df5810c2196c95880c7.jpg",
-          "seasonId": 34569,
-          "url": "https://www.bilibili.com/bangumi/play/ep8463409",
-          "delay": ""
-        },
-        {
-          "id": "6613858",
-          "title": "牧神记",
-          "index": "第112话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/f0eb30d18f76a542220d093be739e814b29c3f61.jpg",
-          "seasonId": 45969,
-          "url": "https://www.bilibili.com/bangumi/play/ep6613858",
-          "delay": ""
-        },
-        {
-          "id": "7332925",
-          "title": "好奇心俱乐部（ Question Club）",
-          "index": "第27话",
-          "time": "17:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/face3326abe6461c3bef38ef3e86d72a3c3776d0.png",
-          "seasonId": 324706,
-          "url": "https://www.bilibili.com/bangumi/play/ep7332925",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "12-7",
       "dateTs": 1796572800,
       "weekday": "一",
-      "isToday": false,
+      "isToday": true,
       "episodes": []
     },
     {
@@ -162,6 +124,24 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/e498647cae38ac05efb4f1119b36e8e911b22b34.png",
           "seasonId": 28747,
           "url": "https://www.bilibili.com/bangumi/play/ep3854828",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "12-13",
+      "dateTs": 1797091200,
+      "weekday": "日",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "6613859",
+          "title": "牧神记",
+          "index": "第113话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/f0eb30d18f76a542220d093be739e814b29c3f61.jpg",
+          "seasonId": 45969,
+          "url": "https://www.bilibili.com/bangumi/play/ep6613859",
           "delay": ""
         }
       ]
