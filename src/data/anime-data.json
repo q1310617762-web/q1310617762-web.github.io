@@ -1,19 +1,12 @@
 {
-  "fetchedAt": "2026-12-08T05:56:49.006Z",
-  "total": 16,
+  "fetchedAt": "2026-12-08T21:41:38.820Z",
+  "total": 17,
   "days": [
-    {
-      "date": "12-8",
-      "dateTs": 1796659200,
-      "weekday": "二",
-      "isToday": true,
-      "episodes": []
-    },
     {
       "date": "12-9",
       "dateTs": 1796745600,
       "weekday": "三",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "6646019",
@@ -213,6 +206,24 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
           "seasonId": 374576,
           "url": "https://www.bilibili.com/bangumi/play/ep8558164",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "12-15",
+      "dateTs": 1797264000,
+      "weekday": "二",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "8558165",
+          "title": "新米奇妙妙屋 第一季",
+          "index": "第9话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
+          "seasonId": 374576,
+          "url": "https://www.bilibili.com/bangumi/play/ep8558165",
           "delay": ""
         }
       ]
