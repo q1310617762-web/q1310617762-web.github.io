@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-08T21:41:38.820Z",
-  "total": 17,
+  "fetchedAt": "2026-12-09T14:08:18.863Z",
+  "total": 18,
   "days": [
     {
       "date": "12-9",
@@ -47,13 +47,23 @@
           "delay": ""
         },
         {
-          "id": "5450399",
+          "id": "8659958",
           "title": "雪王来了！",
           "index": "第36话",
           "time": "11:00",
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/c8ed5b61b9ede38e9117dda62cfd9acf6e16ed28.jpg",
           "seasonId": 283870,
-          "url": "https://www.bilibili.com/bangumi/play/ep5450399",
+          "url": "https://www.bilibili.com/bangumi/play/ep8659958",
+          "delay": ""
+        },
+        {
+          "id": "8614559",
+          "title": "常见副作用",
+          "index": "第1话~第10话",
+          "time": "18:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/0e1c9198fd284e4e8f5e57970746ad80c2d654f7.png",
+          "seasonId": 380825,
+          "url": "https://www.bilibili.com/bangumi/play/ep8614559",
           "delay": ""
         }
       ]
@@ -95,13 +105,13 @@
           "delay": ""
         },
         {
-          "id": "5450400",
+          "id": "8660030",
           "title": "雪王来了！",
           "index": "第37话",
           "time": "11:00",
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/c8ed5b61b9ede38e9117dda62cfd9acf6e16ed28.jpg",
           "seasonId": 283870,
-          "url": "https://www.bilibili.com/bangumi/play/ep5450400",
+          "url": "https://www.bilibili.com/bangumi/play/ep8660030",
           "delay": ""
         },
         {
