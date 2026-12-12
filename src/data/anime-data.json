@@ -1,80 +1,12 @@
 {
-  "fetchedAt": "2026-12-11T02:59:42.066Z",
+  "fetchedAt": "2026-12-12T02:59:51.868Z",
   "total": 16,
   "days": [
-    {
-      "date": "12-11",
-      "dateTs": 1796918400,
-      "weekday": "五",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "5091051",
-          "title": "缔灵爱水心缠",
-          "index": "第20话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/d8329405b37b06eb365ccdcc4abed7981cf45c5a.jpg",
-          "seasonId": 263198,
-          "url": "https://www.bilibili.com/bangumi/play/ep5091051",
-          "delay": ""
-        },
-        {
-          "id": "8558161",
-          "title": "新米奇妙妙屋 第一季",
-          "index": "第5话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
-          "seasonId": 374576,
-          "url": "https://www.bilibili.com/bangumi/play/ep8558161",
-          "delay": ""
-        },
-        {
-          "id": "8058424",
-          "title": "镇魂街 第五季",
-          "index": "即将更新 第1话~第2话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/ad1499a9890ea55e294d8302f819d4a1209999d9.jpg",
-          "seasonId": 119021,
-          "url": "https://www.bilibili.com/bangumi/play/ep8058424",
-          "delay": ""
-        },
-        {
-          "id": "8660030",
-          "title": "雪王来了！",
-          "index": "即将更新 第37话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/c8ed5b61b9ede38e9117dda62cfd9acf6e16ed28.jpg",
-          "seasonId": 283870,
-          "url": "https://www.bilibili.com/bangumi/play/ep8660030",
-          "delay": ""
-        },
-        {
-          "id": "7332926",
-          "title": "好奇心俱乐部（ Question Club）",
-          "index": "第28话",
-          "time": "17:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/face3326abe6461c3bef38ef3e86d72a3c3776d0.png",
-          "seasonId": 324706,
-          "url": "https://www.bilibili.com/bangumi/play/ep7332926",
-          "delay": ""
-        },
-        {
-          "id": "8267843",
-          "title": "开心锤锤世界",
-          "index": "第84话",
-          "time": "18:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/09adce8333dbde03f546e701548ba757871abe53.jpg",
-          "seasonId": 96881,
-          "url": "https://www.bilibili.com/bangumi/play/ep8267843",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "12-12",
       "dateTs": 1797004800,
       "weekday": "六",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "8558162",
@@ -89,7 +21,7 @@
         {
           "id": "3854828",
           "title": "凡人修仙传",
-          "index": "第204话",
+          "index": "即将更新 第204话",
           "time": "11:00",
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/e498647cae38ac05efb4f1119b36e8e911b22b34.png",
           "seasonId": 28747,
@@ -105,6 +37,26 @@
           "seasonId": 34149,
           "url": "https://www.bilibili.com/bangumi/play/ep8594909",
           "delay": ""
+        },
+        {
+          "id": "8745825",
+          "title": "名侦探柯南",
+          "index": "第1283话",
+          "time": "19:30",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/a8d4dad96d5eef87c1ef985c29f42d4189992f84.png",
+          "seasonId": 33378,
+          "url": "https://www.bilibili.com/bangumi/play/ep8745825",
+          "delay": ""
+        },
+        {
+          "id": "8745827",
+          "title": "名侦探柯南（中配）",
+          "index": "第1283话",
+          "time": "19:30",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/d106f458bb63f0dc78c49886ec27b1a137b14e96.png",
+          "seasonId": 33415,
+          "url": "https://www.bilibili.com/bangumi/play/ep8745827",
+          "delay": ""
         }
       ]
     },
@@ -114,6 +66,16 @@
       "weekday": "日",
       "isToday": false,
       "episodes": [
+        {
+          "id": "8744883",
+          "title": "肥志百科",
+          "index": "第181话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/30c124c6f85df11a8a830df5810c2196c95880c7.jpg",
+          "seasonId": 34569,
+          "url": "https://www.bilibili.com/bangumi/play/ep8744883",
+          "delay": ""
+        },
         {
           "id": "8558163",
           "title": "新米奇妙妙屋 第一季",
@@ -214,6 +176,44 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/c8ed5b61b9ede38e9117dda62cfd9acf6e16ed28.jpg",
           "seasonId": 283870,
           "url": "https://www.bilibili.com/bangumi/play/ep5450401",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "12-18",
+      "dateTs": 1797523200,
+      "weekday": "五",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "8558168",
+          "title": "新米奇妙妙屋 第一季",
+          "index": "第12话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
+          "seasonId": 374576,
+          "url": "https://www.bilibili.com/bangumi/play/ep8558168",
+          "delay": ""
+        },
+        {
+          "id": "8058425",
+          "title": "镇魂街 第五季",
+          "index": "第3话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/ad1499a9890ea55e294d8302f819d4a1209999d9.jpg",
+          "seasonId": 119021,
+          "url": "https://www.bilibili.com/bangumi/play/ep8058425",
+          "delay": ""
+        },
+        {
+          "id": "5450402",
+          "title": "雪王来了！",
+          "index": "第39话~第40话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/c8ed5b61b9ede38e9117dda62cfd9acf6e16ed28.jpg",
+          "seasonId": 283870,
+          "url": "https://www.bilibili.com/bangumi/play/ep5450402",
           "delay": ""
         }
       ]
