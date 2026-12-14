@@ -1,50 +1,12 @@
 {
-  "fetchedAt": "2026-12-13T15:24:42.180Z",
-  "total": 13,
+  "fetchedAt": "2026-12-14T07:20:32.530Z",
+  "total": 12,
   "days": [
-    {
-      "date": "12-13",
-      "dateTs": 1797091200,
-      "weekday": "日",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "8744883",
-          "title": "肥志百科",
-          "index": "第181话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/30c124c6f85df11a8a830df5810c2196c95880c7.jpg",
-          "seasonId": 34569,
-          "url": "https://www.bilibili.com/bangumi/play/ep8744883",
-          "delay": ""
-        },
-        {
-          "id": "8558163",
-          "title": "新米奇妙妙屋 第一季",
-          "index": "第7话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
-          "seasonId": 374576,
-          "url": "https://www.bilibili.com/bangumi/play/ep8558163",
-          "delay": ""
-        },
-        {
-          "id": "6613859",
-          "title": "牧神记",
-          "index": "第113话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/f0eb30d18f76a542220d093be739e814b29c3f61.jpg",
-          "seasonId": 45969,
-          "url": "https://www.bilibili.com/bangumi/play/ep6613859",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "12-14",
       "dateTs": 1797177600,
       "weekday": "一",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "8558164",
@@ -184,6 +146,34 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/e498647cae38ac05efb4f1119b36e8e911b22b34.png",
           "seasonId": 28747,
           "url": "https://www.bilibili.com/bangumi/play/ep3854829",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "12-20",
+      "dateTs": 1797696000,
+      "weekday": "日",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "8558170",
+          "title": "新米奇妙妙屋 第一季",
+          "index": "第14话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
+          "seasonId": 374576,
+          "url": "https://www.bilibili.com/bangumi/play/ep8558170",
+          "delay": ""
+        },
+        {
+          "id": "6613860",
+          "title": "牧神记",
+          "index": "第114话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/f0eb30d18f76a542220d093be739e814b29c3f61.jpg",
+          "seasonId": 45969,
+          "url": "https://www.bilibili.com/bangumi/play/ep6613860",
           "delay": ""
         }
       ]
