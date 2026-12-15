@@ -1,31 +1,23 @@
 {
-  "fetchedAt": "2026-12-14T07:20:32.530Z",
-  "total": 12,
+  "fetchedAt": "2026-12-15T07:16:24.438Z",
+  "total": 15,
   "days": [
-    {
-      "date": "12-14",
-      "dateTs": 1797177600,
-      "weekday": "一",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "8558164",
-          "title": "新米奇妙妙屋 第一季",
-          "index": "第8话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
-          "seasonId": 374576,
-          "url": "https://www.bilibili.com/bangumi/play/ep8558164",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "12-15",
       "dateTs": 1797264000,
       "weekday": "二",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
+        {
+          "id": "8830934",
+          "title": "变形金刚 领袖之证 第一季（中文版）",
+          "index": "第1话~第26话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/bed679f86dcd4e281bc75c87fa7a1905884428c9.jpg",
+          "seasonId": 6179,
+          "url": "https://www.bilibili.com/bangumi/play/ep8830934",
+          "delay": ""
+        },
         {
           "id": "8558165",
           "title": "新米奇妙妙屋 第一季",
@@ -34,6 +26,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
           "seasonId": 374576,
           "url": "https://www.bilibili.com/bangumi/play/ep8558165",
+          "delay": ""
+        },
+        {
+          "id": "8830686",
+          "title": "变形金刚：领袖之证 第一季",
+          "index": "第1话~第26话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/9ca0aad9a7bb6da2b0609d9c90ac4402e26ba81c.jpg",
+          "seasonId": 391664,
+          "url": "https://www.bilibili.com/bangumi/play/ep8830686",
           "delay": ""
         }
       ]
@@ -111,13 +113,23 @@
           "delay": ""
         },
         {
-          "id": "5450402",
+          "id": "5450376",
           "title": "雪王来了！",
           "index": "第39话~第40话",
           "time": "11:00",
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/c8ed5b61b9ede38e9117dda62cfd9acf6e16ed28.jpg",
           "seasonId": 283870,
-          "url": "https://www.bilibili.com/bangumi/play/ep5450402",
+          "url": "https://www.bilibili.com/bangumi/play/ep5450376",
+          "delay": ""
+        },
+        {
+          "id": "8850488",
+          "title": "开心锤锤世界",
+          "index": "第85话",
+          "time": "18:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/09adce8333dbde03f546e701548ba757871abe53.jpg",
+          "seasonId": 96881,
+          "url": "https://www.bilibili.com/bangumi/play/ep8850488",
           "delay": ""
         }
       ]
@@ -174,6 +186,24 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/f0eb30d18f76a542220d093be739e814b29c3f61.jpg",
           "seasonId": 45969,
           "url": "https://www.bilibili.com/bangumi/play/ep6613860",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "12-21",
+      "dateTs": 1797782400,
+      "weekday": "一",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "8558171",
+          "title": "新米奇妙妙屋 第一季",
+          "index": "第15话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
+          "seasonId": 374576,
+          "url": "https://www.bilibili.com/bangumi/play/ep8558171",
           "delay": ""
         }
       ]
