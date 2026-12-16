@@ -1,30 +1,12 @@
 {
-  "fetchedAt": "2026-12-16T04:38:02.551Z",
-  "total": 14,
+  "fetchedAt": "2026-12-16T19:45:11.391Z",
+  "total": 16,
   "days": [
-    {
-      "date": "12-16",
-      "dateTs": 1797350400,
-      "weekday": "三",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "8558166",
-          "title": "新米奇妙妙屋 第一季",
-          "index": "第10话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
-          "seasonId": 374576,
-          "url": "https://www.bilibili.com/bangumi/play/ep8558166",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "12-17",
       "dateTs": 1797436800,
       "weekday": "四",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "8558167",
@@ -47,13 +29,13 @@
           "delay": ""
         },
         {
-          "id": "5450401",
+          "id": "8930742",
           "title": "雪王来了！",
           "index": "第38话",
           "time": "11:00",
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/c8ed5b61b9ede38e9117dda62cfd9acf6e16ed28.jpg",
           "seasonId": 283870,
-          "url": "https://www.bilibili.com/bangumi/play/ep5450401",
+          "url": "https://www.bilibili.com/bangumi/play/ep8930742",
           "delay": ""
         }
       ]
@@ -85,13 +67,13 @@
           "delay": ""
         },
         {
-          "id": "5450402",
+          "id": "5450376",
           "title": "雪王来了！",
           "index": "第39话~第40话",
           "time": "11:00",
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/c8ed5b61b9ede38e9117dda62cfd9acf6e16ed28.jpg",
           "seasonId": 283870,
-          "url": "https://www.bilibili.com/bangumi/play/ep5450402",
+          "url": "https://www.bilibili.com/bangumi/play/ep5450376",
           "delay": ""
         },
         {
@@ -130,6 +112,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/e498647cae38ac05efb4f1119b36e8e911b22b34.png",
           "seasonId": 28747,
           "url": "https://www.bilibili.com/bangumi/play/ep3854829",
+          "delay": ""
+        },
+        {
+          "id": "8929901",
+          "title": "我是不白吃",
+          "index": "第1116话",
+          "time": "19:00",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/8ac62df8d1d0c5db8e844f34ca6d3d00548633c2.jpg",
+          "seasonId": 34149,
+          "url": "https://www.bilibili.com/bangumi/play/ep8929901",
           "delay": ""
         }
       ]
@@ -194,6 +186,34 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
           "seasonId": 374576,
           "url": "https://www.bilibili.com/bangumi/play/ep8558172",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "12-23",
+      "dateTs": 1797955200,
+      "weekday": "三",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "8558173",
+          "title": "新米奇妙妙屋 第一季",
+          "index": "第17话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
+          "seasonId": 374576,
+          "url": "https://www.bilibili.com/bangumi/play/ep8558173",
+          "delay": ""
+        },
+        {
+          "id": "8835754",
+          "title": "三体短篇集：平行之境",
+          "index": "第1话~第2话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/03919939aa67242b63bc3351f153a2da1446abe1.jpg",
+          "seasonId": 358613,
+          "url": "https://www.bilibili.com/bangumi/play/ep8835754",
           "delay": ""
         }
       ]
