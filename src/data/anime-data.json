@@ -1,50 +1,12 @@
 {
-  "fetchedAt": "2026-12-17T07:58:49.270Z",
-  "total": 16,
+  "fetchedAt": "2026-12-17T16:13:26.275Z",
+  "total": 18,
   "days": [
-    {
-      "date": "12-17",
-      "dateTs": 1797436800,
-      "weekday": "四",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "8558167",
-          "title": "新米奇妙妙屋 第一季",
-          "index": "第11话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
-          "seasonId": 374576,
-          "url": "https://www.bilibili.com/bangumi/play/ep8558167",
-          "delay": ""
-        },
-        {
-          "id": "8427844",
-          "title": "第一序列 第二季",
-          "index": "第1话~第2话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/4780d722e12f54b3a79c470fe1ce95e074233b98.jpg",
-          "seasonId": 118958,
-          "url": "https://www.bilibili.com/bangumi/play/ep8427844",
-          "delay": ""
-        },
-        {
-          "id": "8930742",
-          "title": "雪王来了！",
-          "index": "第38话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/c8ed5b61b9ede38e9117dda62cfd9acf6e16ed28.jpg",
-          "seasonId": 283870,
-          "url": "https://www.bilibili.com/bangumi/play/ep8930742",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "12-18",
       "dateTs": 1797523200,
       "weekday": "五",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "8558168",
@@ -54,6 +16,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
           "seasonId": 374576,
           "url": "https://www.bilibili.com/bangumi/play/ep8558168",
+          "delay": ""
+        },
+        {
+          "id": "8972025",
+          "title": "家有怪可爱之大侦探 第一季",
+          "index": "第1话~第6话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/d316cb8fbeea26cd9a1516bf58250913df0cff96.jpg",
+          "seasonId": 396182,
+          "url": "https://www.bilibili.com/bangumi/play/ep8972025",
           "delay": ""
         },
         {
@@ -105,6 +77,16 @@
           "delay": ""
         },
         {
+          "id": "8972069",
+          "title": "家有怪可爱之大侦探 第一季",
+          "index": "第7话~第8话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/d316cb8fbeea26cd9a1516bf58250913df0cff96.jpg",
+          "seasonId": 396182,
+          "url": "https://www.bilibili.com/bangumi/play/ep8972069",
+          "delay": ""
+        },
+        {
           "id": "3854829",
           "title": "凡人修仙传",
           "index": "第205话",
@@ -140,6 +122,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
           "seasonId": 374576,
           "url": "https://www.bilibili.com/bangumi/play/ep8558170",
+          "delay": ""
+        },
+        {
+          "id": "8972072",
+          "title": "家有怪可爱之大侦探 第一季",
+          "index": "第9话~第10话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/d316cb8fbeea26cd9a1516bf58250913df0cff96.jpg",
+          "seasonId": 396182,
+          "url": "https://www.bilibili.com/bangumi/play/ep8972072",
           "delay": ""
         },
         {
@@ -214,6 +206,34 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/03919939aa67242b63bc3351f153a2da1446abe1.jpg",
           "seasonId": 358613,
           "url": "https://www.bilibili.com/bangumi/play/ep8835754",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "12-24",
+      "dateTs": 1798041600,
+      "weekday": "四",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "8558174",
+          "title": "新米奇妙妙屋 第一季",
+          "index": "第18话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
+          "seasonId": 374576,
+          "url": "https://www.bilibili.com/bangumi/play/ep8558174",
+          "delay": ""
+        },
+        {
+          "id": "8427846",
+          "title": "第一序列 第二季",
+          "index": "第3话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/4780d722e12f54b3a79c470fe1ce95e074233b98.jpg",
+          "seasonId": 118958,
+          "url": "https://www.bilibili.com/bangumi/play/ep8427846",
           "delay": ""
         }
       ]
