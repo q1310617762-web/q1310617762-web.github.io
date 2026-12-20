@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-19T20:49:02.652Z",
-  "total": 17,
+  "fetchedAt": "2026-12-20T07:31:02.323Z",
+  "total": 18,
   "days": [
     {
       "date": "12-20",
@@ -176,6 +176,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/ad1499a9890ea55e294d8302f819d4a1209999d9.jpg",
           "seasonId": 119021,
           "url": "https://www.bilibili.com/bangumi/play/ep8058426",
+          "delay": ""
+        },
+        {
+          "id": "3725635",
+          "title": "凹凸世界·新生",
+          "index": "第7话",
+          "time": "12:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/10bde2c638efff837ee2fe03a1557a733d3eec65.png",
+          "seasonId": 84438,
+          "url": "https://www.bilibili.com/bangumi/play/ep3725635",
           "delay": ""
         },
         {
