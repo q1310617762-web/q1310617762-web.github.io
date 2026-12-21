@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-20T21:00:13.528Z",
-  "total": 18,
+  "fetchedAt": "2026-12-21T08:19:13.732Z",
+  "total": 17,
   "days": [
     {
       "date": "12-21",
@@ -26,16 +26,6 @@
       "weekday": "二",
       "isToday": false,
       "episodes": [
-        {
-          "id": "9028249",
-          "title": "变形金刚 领袖之证 第二季（中文版）",
-          "index": "第1话~第26话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/ef32f5baac1e69e2056dc01ddb876fdb72cd2f98.jpg",
-          "seasonId": 6180,
-          "url": "https://www.bilibili.com/bangumi/play/ep9028249",
-          "delay": ""
-        },
         {
           "id": "8558172",
           "title": "新米奇妙妙屋 第一季",
