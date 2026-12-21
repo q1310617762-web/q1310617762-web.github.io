@@ -1,30 +1,12 @@
 {
-  "fetchedAt": "2026-12-21T08:19:13.732Z",
+  "fetchedAt": "2026-12-21T19:38:35.918Z",
   "total": 17,
   "days": [
-    {
-      "date": "12-21",
-      "dateTs": 1797782400,
-      "weekday": "一",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "8558171",
-          "title": "新米奇妙妙屋 第一季",
-          "index": "第15话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
-          "seasonId": 374576,
-          "url": "https://www.bilibili.com/bangumi/play/ep8558171",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "12-22",
       "dateTs": 1797868800,
       "weekday": "二",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "8558172",
@@ -224,6 +206,24 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/f0eb30d18f76a542220d093be739e814b29c3f61.jpg",
           "seasonId": 45969,
           "url": "https://www.bilibili.com/bangumi/play/ep6613861",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "12-28",
+      "dateTs": 1798387200,
+      "weekday": "一",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "8558178",
+          "title": "新米奇妙妙屋 第一季",
+          "index": "第22话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
+          "seasonId": 374576,
+          "url": "https://www.bilibili.com/bangumi/play/ep8558178",
           "delay": ""
         }
       ]
