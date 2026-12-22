@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-21T19:38:35.918Z",
-  "total": 17,
+  "fetchedAt": "2026-12-22T08:22:46.713Z",
+  "total": 20,
   "days": [
     {
       "date": "12-22",
@@ -16,6 +16,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
           "seasonId": 374576,
           "url": "https://www.bilibili.com/bangumi/play/ep8558172",
+          "delay": ""
+        },
+        {
+          "id": "9027485",
+          "title": "变形金刚：领袖之证 第二季",
+          "index": "第1话~第26话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/19a743a7156424aae742c5c1ef14c839b0a64aee.jpg",
+          "seasonId": 391666,
+          "url": "https://www.bilibili.com/bangumi/play/ep9027485",
           "delay": ""
         }
       ]
@@ -44,6 +54,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/3c5c81367f23716674416aeed8c08b9d866c93bc.jpg",
           "seasonId": 358613,
           "url": "https://www.bilibili.com/bangumi/play/ep8835754",
+          "delay": ""
+        },
+        {
+          "id": "9137477",
+          "title": "我是不白吃",
+          "index": "第1117话",
+          "time": "19:00",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/8ac62df8d1d0c5db8e844f34ca6d3d00548633c2.jpg",
+          "seasonId": 34149,
+          "url": "https://www.bilibili.com/bangumi/play/ep9137477",
           "delay": ""
         }
       ]
@@ -168,6 +188,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/e498647cae38ac05efb4f1119b36e8e911b22b34.png",
           "seasonId": 28747,
           "url": "https://www.bilibili.com/bangumi/play/ep3854830",
+          "delay": ""
+        },
+        {
+          "id": "9137478",
+          "title": "我是不白吃",
+          "index": "第1118话",
+          "time": "19:00",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/8ac62df8d1d0c5db8e844f34ca6d3d00548633c2.jpg",
+          "seasonId": 34149,
+          "url": "https://www.bilibili.com/bangumi/play/ep9137478",
           "delay": ""
         }
       ]
