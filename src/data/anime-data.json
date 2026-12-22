@@ -1,40 +1,12 @@
 {
-  "fetchedAt": "2026-12-22T08:22:46.713Z",
-  "total": 20,
+  "fetchedAt": "2026-12-22T17:21:32.422Z",
+  "total": 21,
   "days": [
-    {
-      "date": "12-22",
-      "dateTs": 1797868800,
-      "weekday": "二",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "8558172",
-          "title": "新米奇妙妙屋 第一季",
-          "index": "第16话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
-          "seasonId": 374576,
-          "url": "https://www.bilibili.com/bangumi/play/ep8558172",
-          "delay": ""
-        },
-        {
-          "id": "9027485",
-          "title": "变形金刚：领袖之证 第二季",
-          "index": "第1话~第26话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/19a743a7156424aae742c5c1ef14c839b0a64aee.jpg",
-          "seasonId": 391666,
-          "url": "https://www.bilibili.com/bangumi/play/ep9027485",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "12-23",
       "dateTs": 1797955200,
       "weekday": "三",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "8558173",
@@ -44,6 +16,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
           "seasonId": 374576,
           "url": "https://www.bilibili.com/bangumi/play/ep8558173",
+          "delay": ""
+        },
+        {
+          "id": "9163628",
+          "title": "王者？别闹！",
+          "index": "第90话",
+          "time": "11:00",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/8b05f173c5036150fac299f4f48233100a8b81d5.jpg",
+          "seasonId": 26015,
+          "url": "https://www.bilibili.com/bangumi/play/ep9163628",
           "delay": ""
         },
         {
@@ -254,6 +236,34 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
           "seasonId": 374576,
           "url": "https://www.bilibili.com/bangumi/play/ep8558178",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "12-29",
+      "dateTs": 1798473600,
+      "weekday": "二",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "9028313",
+          "title": "变形金刚 领袖之证 第三季（中文版）",
+          "index": "第1话~第13话",
+          "time": "10:00",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/8a8005b9b9d16abce40f974f5df47c30c22f669b.jpg",
+          "seasonId": 6181,
+          "url": "https://www.bilibili.com/bangumi/play/ep9028313",
+          "delay": ""
+        },
+        {
+          "id": "8558179",
+          "title": "新米奇妙妙屋 第一季",
+          "index": "第23话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
+          "seasonId": 374576,
+          "url": "https://www.bilibili.com/bangumi/play/ep8558179",
           "delay": ""
         }
       ]
