@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-23T22:30:05.626Z",
-  "total": 19,
+  "fetchedAt": "2026-12-24T08:11:50.798Z",
+  "total": 20,
   "days": [
     {
       "date": "12-24",
@@ -11,7 +11,7 @@
         {
           "id": "8558174",
           "title": "新米奇妙妙屋 第一季",
-          "index": "即将更新 第18话",
+          "index": "第18话",
           "time": "10:00",
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
           "seasonId": 374576,
@@ -234,6 +234,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
           "seasonId": 374576,
           "url": "https://www.bilibili.com/bangumi/play/ep8558180",
+          "delay": ""
+        },
+        {
+          "id": "9251757",
+          "title": "闽都侠仙传之靖姑",
+          "index": "第1话~第2话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/87b806201cfdf1303add34ea24b1000abf333442.jpg",
+          "seasonId": 306531,
+          "url": "https://www.bilibili.com/bangumi/play/ep9251757",
           "delay": ""
         },
         {
