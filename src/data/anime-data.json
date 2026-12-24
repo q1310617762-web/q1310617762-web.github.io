@@ -1,40 +1,12 @@
 {
-  "fetchedAt": "2026-12-24T08:11:50.798Z",
+  "fetchedAt": "2026-12-24T16:59:04.225Z",
   "total": 20,
   "days": [
-    {
-      "date": "12-24",
-      "dateTs": 1798041600,
-      "weekday": "四",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "8558174",
-          "title": "新米奇妙妙屋 第一季",
-          "index": "第18话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
-          "seasonId": 374576,
-          "url": "https://www.bilibili.com/bangumi/play/ep8558174",
-          "delay": ""
-        },
-        {
-          "id": "8427846",
-          "title": "第一序列 第二季",
-          "index": "第3话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/4780d722e12f54b3a79c470fe1ce95e074233b98.jpg",
-          "seasonId": 118958,
-          "url": "https://www.bilibili.com/bangumi/play/ep8427846",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "12-25",
       "dateTs": 1798128000,
       "weekday": "五",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "8558175",
@@ -254,6 +226,34 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/3c5c81367f23716674416aeed8c08b9d866c93bc.jpg",
           "seasonId": 358613,
           "url": "https://www.bilibili.com/bangumi/play/ep8835755",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "12-31",
+      "dateTs": 1798646400,
+      "weekday": "四",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "8558181",
+          "title": "新米奇妙妙屋 第一季",
+          "index": "第25话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
+          "seasonId": 374576,
+          "url": "https://www.bilibili.com/bangumi/play/ep8558181",
+          "delay": ""
+        },
+        {
+          "id": "8427847",
+          "title": "第一序列 第二季",
+          "index": "第4话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/4780d722e12f54b3a79c470fe1ce95e074233b98.jpg",
+          "seasonId": 118958,
+          "url": "https://www.bilibili.com/bangumi/play/ep8427847",
           "delay": ""
         }
       ]
