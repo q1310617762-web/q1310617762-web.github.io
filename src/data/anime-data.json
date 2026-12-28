@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T21:49:38.013Z",
+  "fetchedAt": "2026-12-28T09:15:15.710Z",
   "total": 18,
   "days": [
     {
@@ -26,16 +26,6 @@
       "weekday": "二",
       "isToday": false,
       "episodes": [
-        {
-          "id": "9028313",
-          "title": "变形金刚 领袖之证 第三季（中文版）",
-          "index": "第1话~第13话",
-          "time": "10:00",
-          "cover": "http://i0.hdslb.com/bfs/bangumi/8a8005b9b9d16abce40f974f5df47c30c22f669b.jpg",
-          "seasonId": 6181,
-          "url": "https://www.bilibili.com/bangumi/play/ep9028313",
-          "delay": ""
-        },
         {
           "id": "8558179",
           "title": "新米奇妙妙屋 第一季",
@@ -158,6 +148,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/10bde2c638efff837ee2fe03a1557a733d3eec65.png",
           "seasonId": 84438,
           "url": "https://www.bilibili.com/bangumi/play/ep3725636",
+          "delay": ""
+        },
+        {
+          "id": "9522389",
+          "title": "开心锤锤世界",
+          "index": "第87话",
+          "time": "18:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/09adce8333dbde03f546e701548ba757871abe53.jpg",
+          "seasonId": 96881,
+          "url": "https://www.bilibili.com/bangumi/play/ep9522389",
           "delay": ""
         }
       ]
