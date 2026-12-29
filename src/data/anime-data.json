@@ -1,50 +1,12 @@
 {
-  "fetchedAt": "2026-12-29T09:01:21.127Z",
-  "total": 21,
+  "fetchedAt": "2026-12-29T17:40:00.309Z",
+  "total": 19,
   "days": [
-    {
-      "date": "12-29",
-      "dateTs": 1798473600,
-      "weekday": "二",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "8558179",
-          "title": "新米奇妙妙屋 第一季",
-          "index": "第23话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
-          "seasonId": 374576,
-          "url": "https://www.bilibili.com/bangumi/play/ep8558179",
-          "delay": ""
-        },
-        {
-          "id": "9028281",
-          "title": "变形金刚：领袖之证 第三季",
-          "index": "第1话~第13话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/e1b4ab645e0ae1ea2d02483fa78fd2bf9747010a.jpg",
-          "seasonId": 391668,
-          "url": "https://www.bilibili.com/bangumi/play/ep9028281",
-          "delay": ""
-        },
-        {
-          "id": "9618367",
-          "title": "金厉害潜水艇",
-          "index": "第1话~第4话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/f0873334419eff9569f524e16158d3f6ecff41c0.png",
-          "seasonId": 387622,
-          "url": "https://www.bilibili.com/bangumi/play/ep9618367",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "12-30",
       "dateTs": 1798560000,
       "weekday": "三",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "8558180",
@@ -266,6 +228,24 @@
       "weekday": "一",
       "isToday": false,
       "episodes": []
+    },
+    {
+      "date": "1-5",
+      "dateTs": 1799078400,
+      "weekday": "二",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "9620370",
+          "title": "金厉害潜水艇",
+          "index": "第8话~第10话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/f0873334419eff9569f524e16158d3f6ecff41c0.png",
+          "seasonId": 387622,
+          "url": "https://www.bilibili.com/bangumi/play/ep9620370",
+          "delay": ""
+        }
+      ]
     }
   ]
 }
