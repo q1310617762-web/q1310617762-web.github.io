@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-28T20:34:01.008Z",
-  "total": 19,
+  "fetchedAt": "2026-12-29T09:01:21.127Z",
+  "total": 21,
   "days": [
     {
       "date": "12-29",
@@ -16,6 +16,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
           "seasonId": 374576,
           "url": "https://www.bilibili.com/bangumi/play/ep8558179",
+          "delay": ""
+        },
+        {
+          "id": "9028281",
+          "title": "变形金刚：领袖之证 第三季",
+          "index": "第1话~第13话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/e1b4ab645e0ae1ea2d02483fa78fd2bf9747010a.jpg",
+          "seasonId": 391668,
+          "url": "https://www.bilibili.com/bangumi/play/ep9028281",
           "delay": ""
         },
         {
@@ -120,6 +130,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/d316cb8fbeea26cd9a1516bf58250913df0cff96.jpg",
           "seasonId": 396182,
           "url": "https://www.bilibili.com/bangumi/play/ep8972080",
+          "delay": ""
+        },
+        {
+          "id": "9681306",
+          "title": "钱王传奇",
+          "index": "第1话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/a0842c4bce00527cccfcba5d453ddb5ec8688bf1.jpg",
+          "seasonId": 403438,
+          "url": "https://www.bilibili.com/bangumi/play/ep9681306",
           "delay": ""
         },
         {
