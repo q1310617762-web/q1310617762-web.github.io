@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-29T22:59:45.995Z",
-  "total": 19,
+  "fetchedAt": "2026-12-30T08:55:44.044Z",
+  "total": 21,
   "days": [
     {
       "date": "12-30",
@@ -11,7 +11,7 @@
         {
           "id": "8558180",
           "title": "新米奇妙妙屋 第一季",
-          "index": "即将更新 第24话",
+          "index": "第24话",
           "time": "10:00",
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
           "seasonId": 374576,
@@ -36,6 +36,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/3c5c81367f23716674416aeed8c08b9d866c93bc.jpg",
           "seasonId": 358613,
           "url": "https://www.bilibili.com/bangumi/play/ep8835755",
+          "delay": ""
+        },
+        {
+          "id": "9744700",
+          "title": "我是不白吃",
+          "index": "即将更新 第1119话",
+          "time": "19:00",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/8ac62df8d1d0c5db8e844f34ca6d3d00548633c2.jpg",
+          "seasonId": 34149,
+          "url": "https://www.bilibili.com/bangumi/play/ep9744700",
           "delay": ""
         }
       ]
@@ -180,6 +190,16 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/e498647cae38ac05efb4f1119b36e8e911b22b34.png",
           "seasonId": 28747,
           "url": "https://www.bilibili.com/bangumi/play/ep3854831",
+          "delay": ""
+        },
+        {
+          "id": "9744701",
+          "title": "我是不白吃",
+          "index": "第1120话",
+          "time": "19:00",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/8ac62df8d1d0c5db8e844f34ca6d3d00548633c2.jpg",
+          "seasonId": 34149,
+          "url": "https://www.bilibili.com/bangumi/play/ep9744701",
           "delay": ""
         }
       ]
