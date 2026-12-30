@@ -1,67 +1,19 @@
 {
-  "fetchedAt": "2026-12-30T08:55:44.044Z",
-  "total": 21,
+  "fetchedAt": "2026-12-30T21:06:13.293Z",
+  "total": 19,
   "days": [
-    {
-      "date": "12-30",
-      "dateTs": 1798560000,
-      "weekday": "三",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "8558180",
-          "title": "新米奇妙妙屋 第一季",
-          "index": "第24话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
-          "seasonId": 374576,
-          "url": "https://www.bilibili.com/bangumi/play/ep8558180",
-          "delay": ""
-        },
-        {
-          "id": "9251757",
-          "title": "闽都侠仙传之靖姑",
-          "index": "第1话~第2话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/87b806201cfdf1303add34ea24b1000abf333442.jpg",
-          "seasonId": 306531,
-          "url": "https://www.bilibili.com/bangumi/play/ep9251757",
-          "delay": ""
-        },
-        {
-          "id": "8835755",
-          "title": "三体短篇集：平行之境",
-          "index": "第3话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/3c5c81367f23716674416aeed8c08b9d866c93bc.jpg",
-          "seasonId": 358613,
-          "url": "https://www.bilibili.com/bangumi/play/ep8835755",
-          "delay": ""
-        },
-        {
-          "id": "9744700",
-          "title": "我是不白吃",
-          "index": "即将更新 第1119话",
-          "time": "19:00",
-          "cover": "http://i0.hdslb.com/bfs/bangumi/image/8ac62df8d1d0c5db8e844f34ca6d3d00548633c2.jpg",
-          "seasonId": 34149,
-          "url": "https://www.bilibili.com/bangumi/play/ep9744700",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "12-31",
       "dateTs": 1798646400,
       "weekday": "四",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "8558181",
           "title": "新米奇妙妙屋 第一季",
           "index": "第25话",
           "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/c7cb1a7e5899de8945bfc5822850f5f9bad1ba87.png",
           "seasonId": 374576,
           "url": "https://www.bilibili.com/bangumi/play/ep8558181",
           "delay": ""
@@ -89,7 +41,7 @@
           "title": "新米奇妙妙屋 第一季",
           "index": "第26话",
           "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/c7cb1a7e5899de8945bfc5822850f5f9bad1ba87.png",
           "seasonId": 374576,
           "url": "https://www.bilibili.com/bangumi/play/ep8558182",
           "delay": ""
@@ -99,7 +51,7 @@
           "title": "家有怪可爱之大侦探 第一季",
           "index": "第17话~第18话",
           "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/d316cb8fbeea26cd9a1516bf58250913df0cff96.jpg",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/8fa289564b9d4a3c4ec9ed07bd8d71cdcd914692.png",
           "seasonId": 396182,
           "url": "https://www.bilibili.com/bangumi/play/ep8972080",
           "delay": ""
@@ -167,7 +119,7 @@
           "title": "新米奇妙妙屋 第一季",
           "index": "第27话",
           "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/c7cb1a7e5899de8945bfc5822850f5f9bad1ba87.png",
           "seasonId": 374576,
           "url": "https://www.bilibili.com/bangumi/play/ep8558183",
           "delay": ""
@@ -177,7 +129,7 @@
           "title": "家有怪可爱之大侦探 第一季",
           "index": "第19话~第20话",
           "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/d316cb8fbeea26cd9a1516bf58250913df0cff96.jpg",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/8fa289564b9d4a3c4ec9ed07bd8d71cdcd914692.png",
           "seasonId": 396182,
           "url": "https://www.bilibili.com/bangumi/play/ep8972082",
           "delay": ""
@@ -215,7 +167,7 @@
           "title": "新米奇妙妙屋 第一季",
           "index": "第28话",
           "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a7a9b3ebaf5f6cd88a65fb2d13fdef72440492c.png",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/c7cb1a7e5899de8945bfc5822850f5f9bad1ba87.png",
           "seasonId": 374576,
           "url": "https://www.bilibili.com/bangumi/play/ep8558184",
           "delay": ""
@@ -225,7 +177,7 @@
           "title": "家有怪可爱之大侦探 第一季",
           "index": "第21话~第22话",
           "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/d316cb8fbeea26cd9a1516bf58250913df0cff96.jpg",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/8fa289564b9d4a3c4ec9ed07bd8d71cdcd914692.png",
           "seasonId": 396182,
           "url": "https://www.bilibili.com/bangumi/play/ep8972084",
           "delay": ""
@@ -263,6 +215,34 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/f0873334419eff9569f524e16158d3f6ecff41c0.png",
           "seasonId": 387622,
           "url": "https://www.bilibili.com/bangumi/play/ep9620370",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "1-6",
+      "dateTs": 1799164800,
+      "weekday": "三",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "9251758",
+          "title": "闽都侠仙传之靖姑",
+          "index": "第3话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/87b806201cfdf1303add34ea24b1000abf333442.jpg",
+          "seasonId": 306531,
+          "url": "https://www.bilibili.com/bangumi/play/ep9251758",
+          "delay": ""
+        },
+        {
+          "id": "8835756",
+          "title": "三体短篇集：平行之境",
+          "index": "第4话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/3c5c81367f23716674416aeed8c08b9d866c93bc.jpg",
+          "seasonId": 358613,
+          "url": "https://www.bilibili.com/bangumi/play/ep8835756",
           "delay": ""
         }
       ]
