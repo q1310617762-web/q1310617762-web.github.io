@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-30T23:12:38.005Z",
-  "total": 19,
+  "fetchedAt": "2026-12-31T08:54:10.047Z",
+  "total": 21,
   "days": [
     {
       "date": "12-31",
@@ -9,19 +9,19 @@
       "isToday": true,
       "episodes": [
         {
-          "id": "8558181",
-          "title": "新米奇妙妙屋 第一季",
-          "index": "即将更新 第25话",
+          "id": "9151064",
+          "title": "Yakka Dee 开口说英语：和我一起找找看",
+          "index": "第10话",
           "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/c7cb1a7e5899de8945bfc5822850f5f9bad1ba87.png",
-          "seasonId": 374576,
-          "url": "https://www.bilibili.com/bangumi/play/ep8558181",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/3fc299c986b046c3d526eb092a2931701beb8fe7.jpg",
+          "seasonId": 383563,
+          "url": "https://www.bilibili.com/bangumi/play/ep9151064",
           "delay": ""
         },
         {
           "id": "8427847",
           "title": "第一序列 第二季",
-          "index": "即将更新 第4话",
+          "index": "第4话",
           "time": "11:00",
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/4780d722e12f54b3a79c470fe1ce95e074233b98.jpg",
           "seasonId": 118958,
@@ -37,13 +37,13 @@
       "isToday": false,
       "episodes": [
         {
-          "id": "8558182",
-          "title": "新米奇妙妙屋 第一季",
-          "index": "第26话",
+          "id": "9151065",
+          "title": "Yakka Dee 开口说英语：和我一起找找看",
+          "index": "第11话",
           "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/c7cb1a7e5899de8945bfc5822850f5f9bad1ba87.png",
-          "seasonId": 374576,
-          "url": "https://www.bilibili.com/bangumi/play/ep8558182",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/3fc299c986b046c3d526eb092a2931701beb8fe7.jpg",
+          "seasonId": 383563,
+          "url": "https://www.bilibili.com/bangumi/play/ep9151065",
           "delay": ""
         },
         {
@@ -115,13 +115,13 @@
       "isToday": false,
       "episodes": [
         {
-          "id": "8558183",
-          "title": "新米奇妙妙屋 第一季",
-          "index": "第27话",
+          "id": "9151066",
+          "title": "Yakka Dee 开口说英语：和我一起找找看",
+          "index": "第12话",
           "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/c7cb1a7e5899de8945bfc5822850f5f9bad1ba87.png",
-          "seasonId": 374576,
-          "url": "https://www.bilibili.com/bangumi/play/ep8558183",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/3fc299c986b046c3d526eb092a2931701beb8fe7.jpg",
+          "seasonId": 383563,
+          "url": "https://www.bilibili.com/bangumi/play/ep9151066",
           "delay": ""
         },
         {
@@ -163,13 +163,13 @@
       "isToday": false,
       "episodes": [
         {
-          "id": "8558184",
-          "title": "新米奇妙妙屋 第一季",
-          "index": "第28话",
+          "id": "9151067",
+          "title": "Yakka Dee 开口说英语：和我一起找找看",
+          "index": "第13话",
           "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/c7cb1a7e5899de8945bfc5822850f5f9bad1ba87.png",
-          "seasonId": 374576,
-          "url": "https://www.bilibili.com/bangumi/play/ep8558184",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/3fc299c986b046c3d526eb092a2931701beb8fe7.jpg",
+          "seasonId": 383563,
+          "url": "https://www.bilibili.com/bangumi/play/ep9151067",
           "delay": ""
         },
         {
@@ -199,7 +199,18 @@
       "dateTs": 1798992000,
       "weekday": "一",
       "isToday": false,
-      "episodes": []
+      "episodes": [
+        {
+          "id": "9151068",
+          "title": "Yakka Dee 开口说英语：和我一起找找看",
+          "index": "第14话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/3fc299c986b046c3d526eb092a2931701beb8fe7.jpg",
+          "seasonId": 383563,
+          "url": "https://www.bilibili.com/bangumi/play/ep9151068",
+          "delay": ""
+        }
+      ]
     },
     {
       "date": "1-5",
@@ -207,6 +218,16 @@
       "weekday": "二",
       "isToday": false,
       "episodes": [
+        {
+          "id": "9151069",
+          "title": "Yakka Dee 开口说英语：和我一起找找看",
+          "index": "第15话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/3fc299c986b046c3d526eb092a2931701beb8fe7.jpg",
+          "seasonId": 383563,
+          "url": "https://www.bilibili.com/bangumi/play/ep9151069",
+          "delay": ""
+        },
         {
           "id": "9620370",
           "title": "金厉害潜水艇",
