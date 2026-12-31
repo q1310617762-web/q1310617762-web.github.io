@@ -1,40 +1,12 @@
 {
-  "fetchedAt": "2026-12-31T08:54:10.047Z",
-  "total": 21,
+  "fetchedAt": "2026-12-31T17:40:21.829Z",
+  "total": 20,
   "days": [
-    {
-      "date": "12-31",
-      "dateTs": 1798646400,
-      "weekday": "四",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "9151064",
-          "title": "Yakka Dee 开口说英语：和我一起找找看",
-          "index": "第10话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/3fc299c986b046c3d526eb092a2931701beb8fe7.jpg",
-          "seasonId": 383563,
-          "url": "https://www.bilibili.com/bangumi/play/ep9151064",
-          "delay": ""
-        },
-        {
-          "id": "8427847",
-          "title": "第一序列 第二季",
-          "index": "第4话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/4780d722e12f54b3a79c470fe1ce95e074233b98.jpg",
-          "seasonId": 118958,
-          "url": "https://www.bilibili.com/bangumi/play/ep8427847",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "1-1",
       "dateTs": 1798732800,
       "weekday": "五",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "9151065",
@@ -264,6 +236,24 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/3c5c81367f23716674416aeed8c08b9d866c93bc.jpg",
           "seasonId": 358613,
           "url": "https://www.bilibili.com/bangumi/play/ep8835756",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "1-7",
+      "dateTs": 1799251200,
+      "weekday": "四",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "8427848",
+          "title": "第一序列 第二季",
+          "index": "第5话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/4780d722e12f54b3a79c470fe1ce95e074233b98.jpg",
+          "seasonId": 118958,
+          "url": "https://www.bilibili.com/bangumi/play/ep8427848",
           "delay": ""
         }
       ]
