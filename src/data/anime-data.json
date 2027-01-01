@@ -1,110 +1,12 @@
 {
-  "fetchedAt": "2027-01-01T09:12:25.667Z",
-  "total": 22,
+  "fetchedAt": "2027-01-01T17:53:51.152Z",
+  "total": 21,
   "days": [
-    {
-      "date": "1-1",
-      "dateTs": 1798732800,
-      "weekday": "五",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "9151065",
-          "title": "Yakka Dee 开口说英语：和我一起找找看",
-          "index": "第11话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/3fc299c986b046c3d526eb092a2931701beb8fe7.jpg",
-          "seasonId": 383563,
-          "url": "https://www.bilibili.com/bangumi/play/ep9151065",
-          "delay": ""
-        },
-        {
-          "id": "8972080",
-          "title": "家有怪可爱之大侦探 第一季",
-          "index": "第17话~第18话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/8fa289564b9d4a3c4ec9ed07bd8d71cdcd914692.png",
-          "seasonId": 396182,
-          "url": "https://www.bilibili.com/bangumi/play/ep8972080",
-          "delay": ""
-        },
-        {
-          "id": "9681306",
-          "title": "钱王传奇",
-          "index": "第1话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/a0842c4bce00527cccfcba5d453ddb5ec8688bf1.jpg",
-          "seasonId": 403438,
-          "url": "https://www.bilibili.com/bangumi/play/ep9681306",
-          "delay": ""
-        },
-        {
-          "id": "8058427",
-          "title": "镇魂街 第五季",
-          "index": "第5话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/ad1499a9890ea55e294d8302f819d4a1209999d9.jpg",
-          "seasonId": 119021,
-          "url": "https://www.bilibili.com/bangumi/play/ep8058427",
-          "delay": ""
-        },
-        {
-          "id": "9618371",
-          "title": "金厉害潜水艇",
-          "index": "第5话~第7话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/f0873334419eff9569f524e16158d3f6ecff41c0.png",
-          "seasonId": 387622,
-          "url": "https://www.bilibili.com/bangumi/play/ep9618371",
-          "delay": ""
-        },
-        {
-          "id": "3725636",
-          "title": "凹凸世界·新生",
-          "index": "第8话",
-          "time": "12:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/10bde2c638efff837ee2fe03a1557a733d3eec65.png",
-          "seasonId": 84438,
-          "url": "https://www.bilibili.com/bangumi/play/ep3725636",
-          "delay": ""
-        },
-        {
-          "id": "9744660",
-          "title": "班班和莉莉的小王国 第二季",
-          "index": "第1话~第52话",
-          "time": "17:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/13a874af74fd60ab751decbc18934d41528adcb2.jpg",
-          "seasonId": 410894,
-          "url": "https://www.bilibili.com/bangumi/play/ep9744660",
-          "delay": ""
-        },
-        {
-          "id": "9743860",
-          "title": "班班和莉莉的小王国 第一季",
-          "index": "第1话~第52话",
-          "time": "17:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/7790adf3e6b2ea7a683ddc85c2a57d7350998760.jpg",
-          "seasonId": 410900,
-          "url": "https://www.bilibili.com/bangumi/play/ep9743860",
-          "delay": ""
-        },
-        {
-          "id": "9522389",
-          "title": "开心锤锤世界",
-          "index": "即将更新 第87话",
-          "time": "18:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/09adce8333dbde03f546e701548ba757871abe53.jpg",
-          "seasonId": 96881,
-          "url": "https://www.bilibili.com/bangumi/play/ep9522389",
-          "delay": ""
-        }
-      ]
-    },
     {
       "date": "1-2",
       "dateTs": 1798819200,
       "weekday": "六",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "9151066",
@@ -145,6 +47,26 @@
           "seasonId": 34149,
           "url": "https://www.bilibili.com/bangumi/play/ep9744701",
           "delay": ""
+        },
+        {
+          "id": "0",
+          "title": "名侦探柯南",
+          "index": "",
+          "time": "19:30",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/a8d4dad96d5eef87c1ef985c29f42d4189992f84.png",
+          "seasonId": 33378,
+          "url": "https://www.bilibili.com/bangumi/play/ep0",
+          "delay": "本周停更"
+        },
+        {
+          "id": "0",
+          "title": "名侦探柯南（中配）",
+          "index": "",
+          "time": "19:30",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/d106f458bb63f0dc78c49886ec27b1a137b14e96.png",
+          "seasonId": 33415,
+          "url": "https://www.bilibili.com/bangumi/play/ep0",
+          "delay": "本周停更"
         }
       ]
     },
@@ -274,6 +196,74 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/4780d722e12f54b3a79c470fe1ce95e074233b98.jpg",
           "seasonId": 118958,
           "url": "https://www.bilibili.com/bangumi/play/ep8427848",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "1-8",
+      "dateTs": 1799337600,
+      "weekday": "五",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "8972086",
+          "title": "家有怪可爱之大侦探 第一季",
+          "index": "第23话~第24话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/8fa289564b9d4a3c4ec9ed07bd8d71cdcd914692.png",
+          "seasonId": 396182,
+          "url": "https://www.bilibili.com/bangumi/play/ep8972086",
+          "delay": ""
+        },
+        {
+          "id": "9681440",
+          "title": "钱王传奇",
+          "index": "第2话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/a0842c4bce00527cccfcba5d453ddb5ec8688bf1.jpg",
+          "seasonId": 403438,
+          "url": "https://www.bilibili.com/bangumi/play/ep9681440",
+          "delay": ""
+        },
+        {
+          "id": "8058428",
+          "title": "镇魂街 第五季",
+          "index": "第6话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/ad1499a9890ea55e294d8302f819d4a1209999d9.jpg",
+          "seasonId": 119021,
+          "url": "https://www.bilibili.com/bangumi/play/ep8058428",
+          "delay": ""
+        },
+        {
+          "id": "9620374",
+          "title": "金厉害潜水艇",
+          "index": "第11话~第13话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/f0873334419eff9569f524e16158d3f6ecff41c0.png",
+          "seasonId": 387622,
+          "url": "https://www.bilibili.com/bangumi/play/ep9620374",
+          "delay": ""
+        },
+        {
+          "id": "3725637",
+          "title": "凹凸世界·新生",
+          "index": "第9话",
+          "time": "12:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/10bde2c638efff837ee2fe03a1557a733d3eec65.png",
+          "seasonId": 84438,
+          "url": "https://www.bilibili.com/bangumi/play/ep3725637",
+          "delay": ""
+        },
+        {
+          "id": "9522390",
+          "title": "开心锤锤世界",
+          "index": "第88话",
+          "time": "18:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/09adce8333dbde03f546e701548ba757871abe53.jpg",
+          "seasonId": 96881,
+          "url": "https://www.bilibili.com/bangumi/play/ep9522390",
           "delay": ""
         }
       ]
