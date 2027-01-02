@@ -1,9 +1,17 @@
 {
-  "updatedAt": "2027-01-01T09:36:30.731Z",
+  "updatedAt": "2027-01-02T08:36:30.965Z",
   "source": "C:/Users/VOS-User/Pictures/Saved Pictures",
-  "count": 53,
-  "total": 53,
+  "count": 54,
+  "total": 54,
   "items": [
+    {
+      "hash": "59eae59d820c",
+      "src": "/photos/59eae59d820c.webp",
+      "title": "青衣生日快乐_视差",
+      "date": "2027-01-02",
+      "desc": "2027-01-02",
+      "source": "青衣生日快乐_视差.gif"
+    },
     {
       "hash": "f03be7357810",
       "src": "/photos/f03be7357810.webp",
@@ -694,6 +702,11 @@
       1791441776995.9949,
       64366,
       "a95c40f5eed3"
+    ],
+    "青衣生日快乐_视差.gif": [
+      1798876526024.0017,
+      9078820,
+      "59eae59d820c"
     ]
   },
   "gated": {
