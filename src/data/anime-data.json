@@ -1,80 +1,12 @@
 {
-  "fetchedAt": "2027-01-02T08:44:45.075Z",
-  "total": 21,
+  "fetchedAt": "2027-01-02T16:44:12.549Z",
+  "total": 17,
   "days": [
-    {
-      "date": "1-2",
-      "dateTs": 1798819200,
-      "weekday": "六",
-      "isToday": true,
-      "episodes": [
-        {
-          "id": "9151066",
-          "title": "Yakka Dee 开口说英语：和我一起找找看",
-          "index": "第12话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/3fc299c986b046c3d526eb092a2931701beb8fe7.jpg",
-          "seasonId": 383563,
-          "url": "https://www.bilibili.com/bangumi/play/ep9151066",
-          "delay": ""
-        },
-        {
-          "id": "8972082",
-          "title": "家有怪可爱之大侦探 第一季",
-          "index": "第19话~第20话",
-          "time": "10:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/8fa289564b9d4a3c4ec9ed07bd8d71cdcd914692.png",
-          "seasonId": 396182,
-          "url": "https://www.bilibili.com/bangumi/play/ep8972082",
-          "delay": ""
-        },
-        {
-          "id": "3854831",
-          "title": "凡人修仙传",
-          "index": "第207话",
-          "time": "11:00",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/e498647cae38ac05efb4f1119b36e8e911b22b34.png",
-          "seasonId": 28747,
-          "url": "https://www.bilibili.com/bangumi/play/ep3854831",
-          "delay": ""
-        },
-        {
-          "id": "9744701",
-          "title": "我是不白吃",
-          "index": "即将更新 第1120话",
-          "time": "19:00",
-          "cover": "http://i0.hdslb.com/bfs/bangumi/image/8ac62df8d1d0c5db8e844f34ca6d3d00548633c2.jpg",
-          "seasonId": 34149,
-          "url": "https://www.bilibili.com/bangumi/play/ep9744701",
-          "delay": ""
-        },
-        {
-          "id": "0",
-          "title": "名侦探柯南",
-          "index": "即将更新 ",
-          "time": "19:30",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/a8d4dad96d5eef87c1ef985c29f42d4189992f84.png",
-          "seasonId": 33378,
-          "url": "https://www.bilibili.com/bangumi/play/ep0",
-          "delay": "本周停更"
-        },
-        {
-          "id": "0",
-          "title": "名侦探柯南（中配）",
-          "index": "即将更新 ",
-          "time": "19:30",
-          "cover": "https://i0.hdslb.com/bfs/bangumi/image/d106f458bb63f0dc78c49886ec27b1a137b14e96.png",
-          "seasonId": 33415,
-          "url": "https://www.bilibili.com/bangumi/play/ep0",
-          "delay": "本周停更"
-        }
-      ]
-    },
     {
       "date": "1-3",
       "dateTs": 1798905600,
       "weekday": "日",
-      "isToday": false,
+      "isToday": true,
       "episodes": [
         {
           "id": "9151067",
@@ -264,6 +196,34 @@
           "cover": "https://i0.hdslb.com/bfs/bangumi/image/09adce8333dbde03f546e701548ba757871abe53.jpg",
           "seasonId": 96881,
           "url": "https://www.bilibili.com/bangumi/play/ep9522390",
+          "delay": ""
+        }
+      ]
+    },
+    {
+      "date": "1-9",
+      "dateTs": 1799424000,
+      "weekday": "六",
+      "isToday": false,
+      "episodes": [
+        {
+          "id": "8972088",
+          "title": "家有怪可爱之大侦探 第一季",
+          "index": "第25话~第26话",
+          "time": "10:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/8fa289564b9d4a3c4ec9ed07bd8d71cdcd914692.png",
+          "seasonId": 396182,
+          "url": "https://www.bilibili.com/bangumi/play/ep8972088",
+          "delay": ""
+        },
+        {
+          "id": "3854832",
+          "title": "凡人修仙传",
+          "index": "第208话",
+          "time": "11:00",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/e498647cae38ac05efb4f1119b36e8e911b22b34.png",
+          "seasonId": 28747,
+          "url": "https://www.bilibili.com/bangumi/play/ep3854832",
           "delay": ""
         }
       ]
